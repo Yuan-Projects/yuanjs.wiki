@@ -2,7 +2,8 @@
 
 ### createClass
 
-### isArray
+### yuanjs.isArray()
+Determine whether the argument is an array.
 
 ### isEmptyObject
 
@@ -24,7 +25,8 @@ Determines if its argument is callable as a function.
 
 ### isEmpty
 
-### inArray
+### yuanjs.inArray()
+Search for a specified value within an array and return its index (or -1 if not found).
 
 ### replaceAll
 
