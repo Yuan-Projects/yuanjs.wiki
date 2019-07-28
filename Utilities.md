@@ -1,14 +1,12 @@
 ### createClass
 
-### createClass
-
 ### yuanjs.isArray()
 Determine whether the argument is an array.
 
 ### yuanjs.isEmptyObject()
 Check to see if an object is empty (contains no enumerable properties).
 
-### isNumber
+### yuanjs.isNumber()
 
 ### yuanjs.isNumeric()
 Determines whether its argument represents a JavaScript number.
