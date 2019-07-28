@@ -1,4 +1,5 @@
 ### yuanjs.createClass()
+A function for defining simple classes.
 
 ### yuanjs.isArray()
 Determine whether the argument is an array.
@@ -7,11 +8,13 @@ Determine whether the argument is an array.
 Check to see if an object is empty (contains no enumerable properties).
 
 ### yuanjs.isNumber()
+Determines whether a value is a number.
 
 ### yuanjs.isNumeric()
 Determines whether its argument represents a JavaScript number.
 
 ### yuanjs.isInteger()
+Check whether a value is an integer.
 
 ### yuanjs.isString()
 
