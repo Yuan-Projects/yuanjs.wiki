@@ -14,7 +14,8 @@
 
 ### isString
 
-### isFunction
+### yuanjs.isFunction()
+Determines if its argument is callable as a function.
 
 ### isNull
 
