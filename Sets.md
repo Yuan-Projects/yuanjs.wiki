@@ -1,0 +1,1 @@
+Set Class: similar to ES2015 Set
