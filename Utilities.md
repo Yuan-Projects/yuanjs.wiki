@@ -27,6 +27,7 @@ Note: Functions provided by the browser like alert() and DOM element methods lik
 ### yuanjs.isNull()
 
 ### yuanjs.isUndefined()
+Determine whether a variable has been declared.
 
 ### yuanjs.isEmpty()
 Determine whether a string is either empty or filled with white spaces.
