@@ -20,6 +20,7 @@ Check whether a value is an integer.
 
 ### yuanjs.isFunction()
 Determines if its argument is callable as a function.
+Note: Functions provided by the browser like alert() and DOM element methods like getAttribute() are not guaranteed to be detected as functions in browsers such as Internet Explorer.
 
 ### yuanjs.isNull()
 
