@@ -39,4 +39,4 @@ Search for a specified value within an array and return its index (or -1 if not 
 Remove the whitespace from the beginning and end of a string.
 
 ### yuanjs.urlArgs()
-
+Returns query string parameters from a query string.
