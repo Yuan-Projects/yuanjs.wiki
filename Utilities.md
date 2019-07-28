@@ -34,6 +34,7 @@ Note: Functions provided by the browser like alert() and DOM element methods lik
 Search for a specified value within an array and return its index (or -1 if not found).
 
 ### yuanjs.replaceAll()
+Replace multiple string with multiple other strings.
 
 ### yuanjs.trim()
 Remove the whitespace from the beginning and end of a string.
