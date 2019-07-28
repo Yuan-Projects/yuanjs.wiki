@@ -8,7 +8,8 @@
 
 ### isNumber
 
-### isNumeric
+### yuanjs.isNumeric()
+Determines whether its argument represents a JavaScript number.
 
 ### isInteger
 
