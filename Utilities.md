@@ -1,4 +1,4 @@
-### createClass
+### yuanjs.createClass()
 
 ### yuanjs.isArray()
 Determine whether the argument is an array.
@@ -11,26 +11,26 @@ Check to see if an object is empty (contains no enumerable properties).
 ### yuanjs.isNumeric()
 Determines whether its argument represents a JavaScript number.
 
-### isInteger
+### yuanjs.isInteger()
 
-### isString
+### yuanjs.isString()
 
 ### yuanjs.isFunction()
 Determines if its argument is callable as a function.
 
-### isNull
+### yuanjs.isNull()
 
-### isUndefined
+### yuanjs.isUndefined()
 
-### isEmpty
+### yuanjs.isEmpty()
 
 ### yuanjs.inArray()
 Search for a specified value within an array and return its index (or -1 if not found).
 
-### replaceAll
+### yuanjs.replaceAll()
 
 ### yuanjs.trim()
 Remove the whitespace from the beginning and end of a string.
 
-### urlArgs
+### yuanjs.urlArgs()
 
