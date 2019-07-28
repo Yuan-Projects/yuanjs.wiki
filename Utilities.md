@@ -31,7 +31,8 @@ Search for a specified value within an array and return its index (or -1 if not 
 
 ### replaceAll
 
-### trim
+### yuanjs.trim()
+Remove the whitespace from the beginning and end of a string.
 
 ### urlArgs
 
