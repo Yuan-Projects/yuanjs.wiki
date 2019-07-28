@@ -17,6 +17,7 @@ Determines whether its argument represents a JavaScript number.
 Check whether a value is an integer.
 
 ### yuanjs.isString()
+Determine if the argument passed is a string.
 
 ### yuanjs.isFunction()
 Determines if its argument is callable as a function.
