@@ -5,7 +5,8 @@
 ### yuanjs.isArray()
 Determine whether the argument is an array.
 
-### isEmptyObject
+### yuanjs.isEmptyObject()
+Check to see if an object is empty (contains no enumerable properties).
 
 ### isNumber
 
